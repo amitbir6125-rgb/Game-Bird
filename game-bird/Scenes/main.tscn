@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://3856tev2f1yq"]
+
+[ext_resource type="Script" path="res://Scenes/main.gd" id="0_main"]
+[ext_resource type="Texture2D" uid="uid://bff66wjf2p65v" path="res://Screenshot 2026-12-05 at 19.55.10.png" id="1_bo1nx"]
+[ext_resource type="PackedScene" uid="uid://br186wwtdi12" path="res://Scenes/bird.tscn" id="2_8gbba"]
+
+[node name="Main" type="Node2D" unique_id=77136363]
+script = ExtResource("0_main")
+
+[node name="Background" type="Sprite2D" parent="." unique_id=535610441]
+position = Vector2(432, 468)
+scale = Vector2(1.72, 2.25)
+texture = ExtResource("1_bo1nx")
+
+[node name="Pipes" type="Node2D" parent="."]
+
+[node name="Bird" parent="." unique_id=1878161662 instance=ExtResource("2_8gbba")]
+position = Vector2(200, 450)
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="ScoreLabel" type="Label" parent="HUD"]
+offset_top = 30.0
+offset_right = 864.0
+offset_bottom = 130.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 8
+theme_override_font_sizes/font_size = 72
+text = "0"
+horizontal_alignment = 1
+
+[node name="LevelLabel" type="Label" parent="HUD"]
+offset_left = 20.0
+offset_top = 20.0
+offset_right = 320.0
+offset_bottom = 70.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 30
+text = "Level 1 / 11"
+
+[node name="BestLabel" type="Label" parent="HUD"]
+offset_left = 544.0
+offset_top = 20.0
+offset_right = 844.0
+offset_bottom = 70.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 30
+text = "Best: 0"
+horizontal_alignment = 2
+
+[node name="Message" type="Label" parent="HUD"]
+offset_top = 250.0
+offset_right = 864.0
+offset_bottom = 650.0
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 6
+theme_override_font_sizes/font_size = 44
+horizontal_alignment = 1
+vertical_alignment = 1

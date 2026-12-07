@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://bpn6r1jg3dujk"]
+
+[ext_resource type="Texture2D" uid="uid://bjovhies4d65s" path="res://image.png" id="1_g5k2s"]
+
+[node name="Bird" type="CharacterBody2D" unique_id=1298446555]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=649408597]
+position = Vector2(453.25, 365)
+scale = Vector2(1.8581461, 1.5434781)
+texture = ExtResource("1_g5k2s")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1727566176]
